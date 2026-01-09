@@ -27,7 +27,6 @@ A full-stack real-time chat application featuring authentication, messaging, and
 ### ❤️ Donation Platform
 ![Express](https://img.shields.io/badge/Express.js-000000?logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
-![Cloud](https://img.shields.io/badge/Cloud-4285F4?logo=google-cloud&logoColor=white)
 
 🔗 **Live:** https://donate-v2.onrender.com/  
 💻 **Repo:** https://github.com/sumitroy01/Donate-v2  
@@ -101,15 +100,14 @@ A fully dockerized 3-tier application demonstrating containerization, service se
 - Backend & platform engineering  
 - Kubernetes & CI/CD automation  
 - Scalable system design  
-- High-impact **product-based / remote roles (20+ LPA)**  
+- Building reliable, production-ready systems  
 
 ---
 
 ## 🌐 Connect With Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sumitroyfop)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sumitfop@gmail.com)
+🔗 **LinkedIn:** https://www.linkedin.com/in/sumitroyfop  
+📧 **Email:** sumitfop@gmail.com
 
 ---
 
 [![](https://visitcount.itsvg.in/api?id=sumitroy01&icon=0&color=0)](https://visitcount.itsvg.in)
-
